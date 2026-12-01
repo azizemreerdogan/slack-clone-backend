@@ -11,7 +11,7 @@ import {s3} from "../../lib/s3.js"
 
 
 
-const MAX_FILE_SIZE = 10 * 1024 * 1024 * 1024 // 10gb
+const MAX_FILE_SIZE = 10 * 1024 * 1024// 10gb
 const UPLOAD_TTL = 600
 const DOWNLOAD_TTL= 3600
 
